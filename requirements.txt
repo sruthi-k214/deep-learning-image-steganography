@@ -1,0 +1,8 @@
+flask
+flask-cors
+python-dotenv
+tensorflow
+numpy
+pillow
+opencv-python
+cryptography
